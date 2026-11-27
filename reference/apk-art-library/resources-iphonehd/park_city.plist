@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>park_pic_happyland_sground_5.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{498,2},{494,612}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{494,612}}</string>
+			<key>sourceSize</key>
+			<string>{494,612}</string>
+		</dict>
+		<key>park_pic_happyland_sground_6.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,2},{494,612}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{494,612}}</string>
+			<key>sourceSize</key>
+			<string>{494,612}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>park_city.pvr.ccz</string>
+		<key>size</key>
+		<string>{994,616}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:aab66b3299e8f6ca260d19de7abc9c44:1/1$</string>
+		<key>textureFileName</key>
+		<string>park_city.pvr.ccz</string>
+	</dict>
+</dict>
+</plist>

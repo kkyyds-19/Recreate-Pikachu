@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "8b091b7b-8e27-420e-a2e8-4e2a19de222b",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "d399d": {
+      "importer": "sprite-frame",
+      "uuid": "8b091b7b-8e27-420e-a2e8-4e2a19de222b@d399d",
+      "displayName": "",
+      "id": "d399d",
+      "name": "pic_godness_0",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 960,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "2eb79ad5-3f7f-4db0-b43e-ffae793ab57b@6c48a",
+        "atlasUuid": "8b091b7b-8e27-420e-a2e8-4e2a19de222b",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_12.png",
+    "format": 2,
+    "uuid": "8b091b7b-8e27-420e-a2e8-4e2a19de222b",
+    "textureUuid": "2eb79ad5-3f7f-4db0-b43e-ffae793ab57b@6c48a"
+  }
+}

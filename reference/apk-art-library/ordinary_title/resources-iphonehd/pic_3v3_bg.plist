@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>ot/pic_3v3_bg/pic_3v3_background.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,2},{320,480}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{320,480}}</string>
+			<key>sourceSize</key>
+			<string>{320,480}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>pic_3v3_bg.pvr.ccz</string>
+		<key>size</key>
+		<string>{324,484}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:1d81d67b8bf7d8086c9ad1f199273ddb:1/1$</string>
+		<key>textureFileName</key>
+		<string>pic_3v3_bg.pvr.ccz</string>
+	</dict>
+</dict>
+</plist>

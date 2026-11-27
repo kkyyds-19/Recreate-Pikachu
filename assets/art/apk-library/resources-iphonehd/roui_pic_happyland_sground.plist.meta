@@ -1,0 +1,109 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "8cd28faa-1232-4be5-8097-0af8b277f608",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "703fc": {
+      "importer": "sprite-frame",
+      "uuid": "8cd28faa-1232-4be5-8097-0af8b277f608@703fc",
+      "displayName": "",
+      "id": "703fc",
+      "name": "roui_pic_happyland_sground_1",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 498,
+        "trimY": 2,
+        "width": 494,
+        "height": 612,
+        "rawWidth": 494,
+        "rawHeight": 612,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "660f0418-3f62-4997-a247-7ec29d8be58a@6c48a",
+        "atlasUuid": "8cd28faa-1232-4be5-8097-0af8b277f608",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7ef29": {
+      "importer": "sprite-frame",
+      "uuid": "8cd28faa-1232-4be5-8097-0af8b277f608@7ef29",
+      "displayName": "",
+      "id": "7ef29",
+      "name": "roui_pic_happyland_sground_2",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 494,
+        "height": 612,
+        "rawWidth": 494,
+        "rawHeight": 612,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "660f0418-3f62-4997-a247-7ec29d8be58a@6c48a",
+        "atlasUuid": "8cd28faa-1232-4be5-8097-0af8b277f608",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "roui_pic_happyland_sground.png",
+    "format": 2,
+    "uuid": "8cd28faa-1232-4be5-8097-0af8b277f608",
+    "textureUuid": "660f0418-3f62-4997-a247-7ec29d8be58a@6c48a"
+  }
+}

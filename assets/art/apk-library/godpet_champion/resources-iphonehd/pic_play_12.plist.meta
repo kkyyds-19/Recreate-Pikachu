@@ -1,0 +1,293 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "93b89": {
+      "importer": "sprite-frame",
+      "uuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282@93b89",
+      "displayName": "",
+      "id": "93b89",
+      "name": "gpc/pic_entrance_arena",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 1,
+        "trimX": 2,
+        "trimY": 520,
+        "width": 600,
+        "height": 164,
+        "rawWidth": 600,
+        "rawHeight": 190,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ced0d672-646c-4838-b52d-06f55441ea0a@6c48a",
+        "atlasUuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8b3ac": {
+      "importer": "sprite-frame",
+      "uuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282@8b3ac",
+      "displayName": "",
+      "id": "8b3ac",
+      "name": "gpc/pic_entrance_arena_lock",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": -1,
+        "trimX": 2,
+        "trimY": 180,
+        "width": 600,
+        "height": 170,
+        "rawWidth": 600,
+        "rawHeight": 190,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ced0d672-646c-4838-b52d-06f55441ea0a@6c48a",
+        "atlasUuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c6772": {
+      "importer": "sprite-frame",
+      "uuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282@c6772",
+      "displayName": "",
+      "id": "c6772",
+      "name": "gpc/pic_entrance_championPVP",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 2,
+        "trimX": 2,
+        "trimY": 352,
+        "width": 600,
+        "height": 166,
+        "rawWidth": 600,
+        "rawHeight": 190,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ced0d672-646c-4838-b52d-06f55441ea0a@6c48a",
+        "atlasUuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7c80d": {
+      "importer": "sprite-frame",
+      "uuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282@7c80d",
+      "displayName": "",
+      "id": "7c80d",
+      "name": "gpc/pic_entrance_championPVP_bg",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 2,
+        "offsetY": -1,
+        "trimX": 2,
+        "trimY": 686,
+        "width": 284,
+        "height": 164,
+        "rawWidth": 288,
+        "rawHeight": 166,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ced0d672-646c-4838-b52d-06f55441ea0a@6c48a",
+        "atlasUuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e598": {
+      "importer": "sprite-frame",
+      "uuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282@7e598",
+      "displayName": "",
+      "id": "7e598",
+      "name": "gpc/pic_entrance_championPVP_jiangbei",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 288,
+        "trimY": 686,
+        "width": 77,
+        "height": 85,
+        "rawWidth": 77,
+        "rawHeight": 89,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ced0d672-646c-4838-b52d-06f55441ea0a@6c48a",
+        "atlasUuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fbfaa": {
+      "importer": "sprite-frame",
+      "uuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282@fbfaa",
+      "displayName": "",
+      "id": "fbfaa",
+      "name": "gpc/pic_entrance_championPVP_lock",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 7,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 600,
+        "height": 176,
+        "rawWidth": 600,
+        "rawHeight": 190,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ced0d672-646c-4838-b52d-06f55441ea0a@6c48a",
+        "atlasUuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_play_12.png",
+    "format": 2,
+    "uuid": "a17fa5b4-db82-48d4-94fc-6a80cce42282",
+    "textureUuid": "ced0d672-646c-4838-b52d-06f55441ea0a@6c48a"
+  }
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>rxent_new_btn_spuerfeedback.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{360,335},{80,78}}</string>
+			<key>offset</key>
+			<string>{0,1}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{80,78}}</string>
+			<key>sourceSize</key>
+			<string>{80,80}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>rxent_pic_index_func.png</string>
+		<key>size</key>
+		<string>{1003,488}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:a8d1a6f94873f3b13ca99a94ad7566f2:1/1$</string>
+		<key>textureFileName</key>
+		<string>rxent_pic_index_func.png</string>
+	</dict>
+</dict>
+</plist>

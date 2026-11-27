@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "75d7e30c-a839-497b-a38f-3f22d4fc162d",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "e288e": {
+      "importer": "sprite-frame",
+      "uuid": "75d7e30c-a839-497b-a38f-3f22d4fc162d@e288e",
+      "displayName": "",
+      "id": "e288e",
+      "name": "flash_pic_light_1",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 3,
+        "offsetY": 7,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 762,
+        "height": 605,
+        "rawWidth": 768,
+        "rawHeight": 619,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "cdd71b48-20f3-44c8-aa93-b72ea77cfab0@6c48a",
+        "atlasUuid": "75d7e30c-a839-497b-a38f-3f22d4fc162d",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_rolelvup3.png",
+    "format": 2,
+    "uuid": "75d7e30c-a839-497b-a38f-3f22d4fc162d",
+    "textureUuid": "cdd71b48-20f3-44c8-aa93-b72ea77cfab0@6c48a"
+  }
+}

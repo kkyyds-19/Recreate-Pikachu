@@ -1,0 +1,293 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "d1b6c": {
+      "importer": "sprite-frame",
+      "uuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab@d1b6c",
+      "displayName": "",
+      "id": "d1b6c",
+      "name": "pic_index_chapter",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 289,
+        "height": 207,
+        "rawWidth": 307,
+        "rawHeight": 233,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "2e366a62-5d0e-4e70-98f9-301400d4e0d5@6c48a",
+        "atlasUuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "946fa": {
+      "importer": "sprite-frame",
+      "uuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab@946fa",
+      "displayName": "",
+      "id": "946fa",
+      "name": "pic_union_boss_hp00",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": 0,
+        "trimX": 293,
+        "trimY": 2,
+        "width": 172,
+        "height": 28,
+        "rawWidth": 174,
+        "rawHeight": 30,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "2e366a62-5d0e-4e70-98f9-301400d4e0d5@6c48a",
+        "atlasUuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2fe93": {
+      "importer": "sprite-frame",
+      "uuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab@2fe93",
+      "displayName": "",
+      "id": "2fe93",
+      "name": "pic_union_boss_hp01",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": 0,
+        "trimX": 293,
+        "trimY": 113,
+        "width": 168,
+        "height": 25,
+        "rawWidth": 170,
+        "rawHeight": 27,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "2e366a62-5d0e-4e70-98f9-301400d4e0d5@6c48a",
+        "atlasUuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "07fbc": {
+      "importer": "sprite-frame",
+      "uuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab@07fbc",
+      "displayName": "",
+      "id": "07fbc",
+      "name": "pic_union_boss_hp02",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": 0,
+        "trimX": 293,
+        "trimY": 86,
+        "width": 168,
+        "height": 25,
+        "rawWidth": 170,
+        "rawHeight": 27,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "2e366a62-5d0e-4e70-98f9-301400d4e0d5@6c48a",
+        "atlasUuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "45a54": {
+      "importer": "sprite-frame",
+      "uuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab@45a54",
+      "displayName": "",
+      "id": "45a54",
+      "name": "pic_union_boss_hp03",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": 0,
+        "trimX": 293,
+        "trimY": 59,
+        "width": 168,
+        "height": 25,
+        "rawWidth": 170,
+        "rawHeight": 27,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "2e366a62-5d0e-4e70-98f9-301400d4e0d5@6c48a",
+        "atlasUuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3a3a3": {
+      "importer": "sprite-frame",
+      "uuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab@3a3a3",
+      "displayName": "",
+      "id": "3a3a3",
+      "name": "pic_union_boss_hp04",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": 0,
+        "trimX": 293,
+        "trimY": 32,
+        "width": 168,
+        "height": 25,
+        "rawWidth": 170,
+        "rawHeight": 27,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "2e366a62-5d0e-4e70-98f9-301400d4e0d5@6c48a",
+        "atlasUuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_union_boss.png",
+    "format": 2,
+    "uuid": "1444fbad-8de8-4e6b-8ae3-1280f54c53ab",
+    "textureUuid": "2e366a62-5d0e-4e70-98f9-301400d4e0d5@6c48a"
+  }
+}

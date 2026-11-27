@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>gpc/pic_bg_shop_1.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,2},{320,480}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{320,480}}</string>
+			<key>sourceSize</key>
+			<string>{320,480}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>pic_7.png</string>
+		<key>size</key>
+		<string>{324,484}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:f728d9eca84a89c6c458169dc1fadb40:1/1$</string>
+		<key>textureFileName</key>
+		<string>pic_7.png</string>
+	</dict>
+</dict>
+</plist>

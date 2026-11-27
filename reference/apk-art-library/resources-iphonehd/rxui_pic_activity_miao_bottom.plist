@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>rxui_pic_miao_elsebottom.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{538,349},{401,401}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{401,401}}</string>
+			<key>sourceSize</key>
+			<string>{401,401}</string>
+		</dict>
+		<key>rxui_pic_miao_introduce.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{538,2},{412,345}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{412,345}}</string>
+			<key>sourceSize</key>
+			<string>{412,345}</string>
+		</dict>
+		<key>rxui_pic_miao_main_bottom.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,2},{534,694}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{534,694}}</string>
+			<key>sourceSize</key>
+			<string>{534,694}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>rxui_pic_activity_miao_bottom.pvr.ccz</string>
+		<key>size</key>
+		<string>{952,752}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:66916447dc22744c6fd46d4e3f59a563:1/1$</string>
+		<key>textureFileName</key>
+		<string>rxui_pic_activity_miao_bottom.pvr.ccz</string>
+	</dict>
+</dict>
+</plist>

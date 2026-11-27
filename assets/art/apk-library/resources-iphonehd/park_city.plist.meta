@@ -1,0 +1,109 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "ea86313a-83bd-4f39-b296-dfa4cc359e52",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "1ea71": {
+      "importer": "sprite-frame",
+      "uuid": "ea86313a-83bd-4f39-b296-dfa4cc359e52@1ea71",
+      "displayName": "",
+      "id": "1ea71",
+      "name": "park_pic_happyland_sground_5",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 498,
+        "trimY": 2,
+        "width": 494,
+        "height": 612,
+        "rawWidth": 494,
+        "rawHeight": 612,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "325e534d-e40e-494b-8f3e-657deb895f06@6c48a",
+        "atlasUuid": "ea86313a-83bd-4f39-b296-dfa4cc359e52",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9e61b": {
+      "importer": "sprite-frame",
+      "uuid": "ea86313a-83bd-4f39-b296-dfa4cc359e52@9e61b",
+      "displayName": "",
+      "id": "9e61b",
+      "name": "park_pic_happyland_sground_6",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 494,
+        "height": 612,
+        "rawWidth": 494,
+        "rawHeight": 612,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "325e534d-e40e-494b-8f3e-657deb895f06@6c48a",
+        "atlasUuid": "ea86313a-83bd-4f39-b296-dfa4cc359e52",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "park_city.png",
+    "format": 2,
+    "uuid": "ea86313a-83bd-4f39-b296-dfa4cc359e52",
+    "textureUuid": "325e534d-e40e-494b-8f3e-657deb895f06@6c48a"
+  }
+}

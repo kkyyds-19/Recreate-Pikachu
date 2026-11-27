@@ -1,0 +1,155 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "1c93329f-4957-48a3-8e81-22178253e5b6",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "c037c": {
+      "importer": "sprite-frame",
+      "uuid": "1c93329f-4957-48a3-8e81-22178253e5b6@c037c",
+      "displayName": "",
+      "id": "c037c",
+      "name": "rxui_pic_miao_elsebottom",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 538,
+        "trimY": 349,
+        "width": 401,
+        "height": 401,
+        "rawWidth": 401,
+        "rawHeight": 401,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "005771c9-5c63-44f5-a67d-9fc8b44c4302@6c48a",
+        "atlasUuid": "1c93329f-4957-48a3-8e81-22178253e5b6",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8cca": {
+      "importer": "sprite-frame",
+      "uuid": "1c93329f-4957-48a3-8e81-22178253e5b6@b8cca",
+      "displayName": "",
+      "id": "b8cca",
+      "name": "rxui_pic_miao_introduce",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 538,
+        "trimY": 2,
+        "width": 412,
+        "height": 345,
+        "rawWidth": 412,
+        "rawHeight": 345,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "005771c9-5c63-44f5-a67d-9fc8b44c4302@6c48a",
+        "atlasUuid": "1c93329f-4957-48a3-8e81-22178253e5b6",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6fa7d": {
+      "importer": "sprite-frame",
+      "uuid": "1c93329f-4957-48a3-8e81-22178253e5b6@6fa7d",
+      "displayName": "",
+      "id": "6fa7d",
+      "name": "rxui_pic_miao_main_bottom",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 534,
+        "height": 694,
+        "rawWidth": 534,
+        "rawHeight": 694,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "005771c9-5c63-44f5-a67d-9fc8b44c4302@6c48a",
+        "atlasUuid": "1c93329f-4957-48a3-8e81-22178253e5b6",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "rxui_pic_activity_miao_bottom.png",
+    "format": 2,
+    "uuid": "1c93329f-4957-48a3-8e81-22178253e5b6",
+    "textureUuid": "005771c9-5c63-44f5-a67d-9fc8b44c4302@6c48a"
+  }
+}

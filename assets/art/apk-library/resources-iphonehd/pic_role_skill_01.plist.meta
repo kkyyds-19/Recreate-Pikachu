@@ -1,0 +1,155 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "2bc785cf-da1a-4c59-b201-457b1d9fd8f5",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "5cd4f": {
+      "importer": "sprite-frame",
+      "uuid": "2bc785cf-da1a-4c59-b201-457b1d9fd8f5@5cd4f",
+      "displayName": "",
+      "id": "5cd4f",
+      "name": "pic_poison_00",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -9,
+        "offsetY": -10,
+        "trimX": 488,
+        "trimY": 2,
+        "width": 232,
+        "height": 236,
+        "rawWidth": 256,
+        "rawHeight": 256,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "77cc5df6-fc2c-4cbd-a490-fbc86465e6e1@6c48a",
+        "atlasUuid": "2bc785cf-da1a-4c59-b201-457b1d9fd8f5",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d80a1": {
+      "importer": "sprite-frame",
+      "uuid": "2bc785cf-da1a-4c59-b201-457b1d9fd8f5@d80a1",
+      "displayName": "",
+      "id": "d80a1",
+      "name": "pic_poison_01",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 2,
+        "offsetY": 6,
+        "trimX": 248,
+        "trimY": 2,
+        "width": 238,
+        "height": 244,
+        "rawWidth": 256,
+        "rawHeight": 256,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "77cc5df6-fc2c-4cbd-a490-fbc86465e6e1@6c48a",
+        "atlasUuid": "2bc785cf-da1a-4c59-b201-457b1d9fd8f5",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6aae7": {
+      "importer": "sprite-frame",
+      "uuid": "2bc785cf-da1a-4c59-b201-457b1d9fd8f5@6aae7",
+      "displayName": "",
+      "id": "6aae7",
+      "name": "pic_poison_02",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -6,
+        "offsetY": -2,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 244,
+        "height": 252,
+        "rawWidth": 256,
+        "rawHeight": 256,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "77cc5df6-fc2c-4cbd-a490-fbc86465e6e1@6c48a",
+        "atlasUuid": "2bc785cf-da1a-4c59-b201-457b1d9fd8f5",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_role_skill_01.png",
+    "format": 2,
+    "uuid": "2bc785cf-da1a-4c59-b201-457b1d9fd8f5",
+    "textureUuid": "77cc5df6-fc2c-4cbd-a490-fbc86465e6e1@6c48a"
+  }
+}

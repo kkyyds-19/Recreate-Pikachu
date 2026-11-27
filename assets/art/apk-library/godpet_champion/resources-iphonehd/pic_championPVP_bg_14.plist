@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>gpc/pic_championPVP_bg_14.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,2},{720,720}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{720,720}}</string>
+			<key>sourceSize</key>
+			<string>{720,720}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>pic_championPVP_bg_14.png</string>
+		<key>size</key>
+		<string>{724,724}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:88737542e76950bf822ae989a8c9df44:1/1$</string>
+		<key>textureFileName</key>
+		<string>pic_championPVP_bg_14.png</string>
+	</dict>
+</dict>
+</plist>

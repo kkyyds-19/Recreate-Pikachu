@@ -1,0 +1,133 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "hatchery-lightning",
+    "_objFlags": 0,
+    "__editorExtras__": {
+      "embeddedPlayerGroups": []
+    },
+    "_native": "",
+    "sample": 11,
+    "speed": 1,
+    "wrapMode": 2,
+    "enableTrsBlending": false,
+    "_duration": 1.0909090909090908,
+    "_hash": 0,
+    "_tracks": [
+      {
+        "__id__": 1
+      }
+    ],
+    "_exoticAnimation": null,
+    "_events": [],
+    "_embeddedPlayers": [],
+    "_additiveSettings": {
+      "__id__": 6
+    },
+    "_auxiliaryCurveEntries": []
+  },
+  {
+    "__type__": "cc.animation.ObjectTrack",
+    "_binding": {
+      "__type__": "cc.animation.TrackBinding",
+      "path": {
+        "__id__": 2
+      },
+      "proxy": null
+    },
+    "_channel": {
+      "__id__": 4
+    }
+  },
+  {
+    "__type__": "cc.animation.TrackPath",
+    "_paths": [
+      {
+        "__id__": 3
+      },
+      "spriteFrame"
+    ]
+  },
+  {
+    "__type__": "cc.animation.ComponentPath",
+    "component": "cc.Sprite"
+  },
+  {
+    "__type__": "cc.animation.Channel",
+    "_curve": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.ObjectCurve",
+    "_times": [
+      0,
+      0.09090909090909091,
+      0.18181818181818182,
+      0.2727272727272727,
+      0.36363636363636365,
+      0.45454545454545453,
+      0.5454545454545454,
+      0.6363636363636364,
+      0.7272727272727273,
+      0.8181818181818182,
+      0.9090909090909091,
+      1
+    ],
+    "_values": [
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@37621",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@ba89d",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@d553e",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@e128a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@e0de4",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@0e9d6",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@05e52",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@d4346",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@b97a8",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@d927b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@62ff9",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "840c4de0-78e8-4bf5-9c45-47df7e1df71b@010ac",
+        "__expectedType__": "cc.SpriteFrame"
+      }
+    ]
+  },
+  {
+    "__type__": "cc.AnimationClipAdditiveSettings",
+    "enabled": false,
+    "refClip": null
+  }
+]

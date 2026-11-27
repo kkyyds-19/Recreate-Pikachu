@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "2d31696c-fa81-4daa-9daa-45319fb3ad42",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "a68f9": {
+      "importer": "sprite-frame",
+      "uuid": "2d31696c-fa81-4daa-9daa-45319fb3ad42@a68f9",
+      "displayName": "",
+      "id": "a68f9",
+      "name": "rxui_ui_payactnew_bg",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 960,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "c404ce49-4cd2-4c0c-a7ae-2d6ee9b159ba@6c48a",
+        "atlasUuid": "2d31696c-fa81-4daa-9daa-45319fb3ad42",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "rxui_ui_payactnew_2.png",
+    "format": 2,
+    "uuid": "2d31696c-fa81-4daa-9daa-45319fb3ad42",
+    "textureUuid": "c404ce49-4cd2-4c0c-a7ae-2d6ee9b159ba@6c48a"
+  }
+}

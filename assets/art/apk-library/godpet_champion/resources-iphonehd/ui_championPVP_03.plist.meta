@@ -1,0 +1,247 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "8b8b9": {
+      "importer": "sprite-frame",
+      "uuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5@8b8b9",
+      "displayName": "",
+      "id": "8b8b9",
+      "name": "gpc/ui_championPVP_btn_disable",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 710,
+        "width": 158,
+        "height": 51,
+        "rawWidth": 158,
+        "rawHeight": 51,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "05498300-851d-49b0-808c-0d602043197d@6c48a",
+        "atlasUuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1a9b9": {
+      "importer": "sprite-frame",
+      "uuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5@1a9b9",
+      "displayName": "",
+      "id": "1a9b9",
+      "name": "gpc/ui_championPVP_combg_01",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 345,
+        "width": 583,
+        "height": 341,
+        "rawWidth": 591,
+        "rawHeight": 341,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "05498300-851d-49b0-808c-0d602043197d@6c48a",
+        "atlasUuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a09d4": {
+      "importer": "sprite-frame",
+      "uuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5@a09d4",
+      "displayName": "",
+      "id": "a09d4",
+      "name": "gpc/ui_championPVP_combg_02",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 583,
+        "height": 341,
+        "rawWidth": 591,
+        "rawHeight": 341,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "05498300-851d-49b0-808c-0d602043197d@6c48a",
+        "atlasUuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5c5ef": {
+      "importer": "sprite-frame",
+      "uuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5@5c5ef",
+      "displayName": "",
+      "id": "5c5ef",
+      "name": "gpc/ui_championPVP_combg_titie01",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 763,
+        "width": 550,
+        "height": 20,
+        "rawWidth": 550,
+        "rawHeight": 20,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "05498300-851d-49b0-808c-0d602043197d@6c48a",
+        "atlasUuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e678e": {
+      "importer": "sprite-frame",
+      "uuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5@e678e",
+      "displayName": "",
+      "id": "e678e",
+      "name": "gpc/ui_championPVP_combg_titie02",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 688,
+        "width": 550,
+        "height": 20,
+        "rawWidth": 550,
+        "rawHeight": 20,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "05498300-851d-49b0-808c-0d602043197d@6c48a",
+        "atlasUuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "ui_championPVP_03.png",
+    "format": 2,
+    "uuid": "12fe8dba-d952-48ed-804f-8909a0ceb1e5",
+    "textureUuid": "05498300-851d-49b0-808c-0d602043197d@6c48a"
+  }
+}

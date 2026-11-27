@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "93f5becb-3c21-4c1e-971d-549acfdba0a0",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "6bbba": {
+      "importer": "sprite-frame",
+      "uuid": "93f5becb-3c21-4c1e-971d-549acfdba0a0@6bbba",
+      "displayName": "",
+      "id": "6bbba",
+      "name": "fenghuanggagjagakj",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -1.5,
+        "offsetY": 1.5,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 1,
+        "height": 1,
+        "rawWidth": 4,
+        "rawHeight": 4,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "c342e228-4f53-4b0f-b791-199b98a1d5e3@6c48a",
+        "atlasUuid": "93f5becb-3c21-4c1e-971d-549acfdba0a0",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_10.png",
+    "format": 2,
+    "uuid": "93f5becb-3c21-4c1e-971d-549acfdba0a0",
+    "textureUuid": "c342e228-4f53-4b0f-b791-199b98a1d5e3@6c48a"
+  }
+}

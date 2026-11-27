@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "ff99ba0d-8ceb-4b8e-b4ab-ec48d85841b4",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "3c55d": {
+      "importer": "sprite-frame",
+      "uuid": "ff99ba0d-8ceb-4b8e-b4ab-ec48d85841b4@3c55d",
+      "displayName": "",
+      "id": "3c55d",
+      "name": "pic_megawar_bg",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 960,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "4078666d-595b-43fd-a9a8-856149624aca@6c48a",
+        "atlasUuid": "ff99ba0d-8ceb-4b8e-b4ab-ec48d85841b4",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_megawar_bg.png",
+    "format": 2,
+    "uuid": "ff99ba0d-8ceb-4b8e-b4ab-ec48d85841b4",
+    "textureUuid": "4078666d-595b-43fd-a9a8-856149624aca@6c48a"
+  }
+}

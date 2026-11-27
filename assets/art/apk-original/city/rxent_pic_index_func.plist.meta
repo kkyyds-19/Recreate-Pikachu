@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "9d5e6b5a-148e-424d-b0cf-ed8eba6c30eb",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "6c5a2": {
+      "importer": "sprite-frame",
+      "uuid": "9d5e6b5a-148e-424d-b0cf-ed8eba6c30eb@6c5a2",
+      "displayName": "",
+      "id": "6c5a2",
+      "name": "rxent_new_btn_spuerfeedback",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 1,
+        "trimX": 360,
+        "trimY": 335,
+        "width": 80,
+        "height": 78,
+        "rawWidth": 80,
+        "rawHeight": 80,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f0e0bc9a-fa62-4ae9-8f34-31599089dafc@6c48a",
+        "atlasUuid": "9d5e6b5a-148e-424d-b0cf-ed8eba6c30eb",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "rxent_pic_index_func.png",
+    "format": 2,
+    "uuid": "9d5e6b5a-148e-424d-b0cf-ed8eba6c30eb",
+    "textureUuid": "f0e0bc9a-fa62-4ae9-8f34-31599089dafc@6c48a"
+  }
+}

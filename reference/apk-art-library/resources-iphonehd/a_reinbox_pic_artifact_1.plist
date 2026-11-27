@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>a_reinbox_pic_artifact_bg.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,2},{640,960}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{640,960}}</string>
+			<key>sourceSize</key>
+			<string>{640,960}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>a_reinbox_pic_artifact_1.pvr.ccz</string>
+		<key>size</key>
+		<string>{644,964}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:8bbe52bc7f6cd2e133e89c5ba42aad7d:1/1$</string>
+		<key>textureFileName</key>
+		<string>a_reinbox_pic_artifact_1.pvr.ccz</string>
+	</dict>
+</dict>
+</plist>

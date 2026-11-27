@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "5e25d563-4a41-4e0f-a808-e99a68630ac0",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "9f39b": {
+      "importer": "sprite-frame",
+      "uuid": "5e25d563-4a41-4e0f-a808-e99a68630ac0@9f39b",
+      "displayName": "",
+      "id": "9f39b",
+      "name": "a_reinbox_pic_win_bg",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 256,
+        "height": 256,
+        "rawWidth": 256,
+        "rawHeight": 256,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "4fec8cea-35dc-44f5-b6d0-df9151c6fb97@6c48a",
+        "atlasUuid": "5e25d563-4a41-4e0f-a808-e99a68630ac0",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "a_reinbox_pic_fight_result3.png",
+    "format": 2,
+    "uuid": "5e25d563-4a41-4e0f-a808-e99a68630ac0",
+    "textureUuid": "4fec8cea-35dc-44f5-b6d0-df9151c6fb97@6c48a"
+  }
+}

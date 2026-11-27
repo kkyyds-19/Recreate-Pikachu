@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "ecace099-17cc-436a-8bc5-a914e8525c67",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "aef0b": {
+      "importer": "sprite-frame",
+      "uuid": "ecace099-17cc-436a-8bc5-a914e8525c67@aef0b",
+      "displayName": "",
+      "id": "aef0b",
+      "name": "b_friendship_pic_bg_shop_1",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 320,
+        "height": 480,
+        "rawWidth": 320,
+        "rawHeight": 480,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ecb89ffc-ae8a-45eb-b442-f6c16285c50f@6c48a",
+        "atlasUuid": "ecace099-17cc-436a-8bc5-a914e8525c67",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "b_friendship_pic_7.png",
+    "format": 2,
+    "uuid": "ecace099-17cc-436a-8bc5-a914e8525c67",
+    "textureUuid": "ecb89ffc-ae8a-45eb-b442-f6c16285c50f@6c48a"
+  }
+}

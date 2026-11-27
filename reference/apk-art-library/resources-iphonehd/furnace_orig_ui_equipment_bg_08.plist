@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>furnace_orig_ui_stone_bg_jinglian.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,2},{547,602}}</string>
+			<key>offset</key>
+			<string>{0,0}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,0},{547,602}}</string>
+			<key>sourceSize</key>
+			<string>{547,602}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>furnace_orig_ui_equipment_bg_08.pvr.ccz</string>
+		<key>size</key>
+		<string>{551,606}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:3037d059d0201edaad47025a9c9dc976:1/1$</string>
+		<key>textureFileName</key>
+		<string>furnace_orig_ui_equipment_bg_08.pvr.ccz</string>
+	</dict>
+</dict>
+</plist>

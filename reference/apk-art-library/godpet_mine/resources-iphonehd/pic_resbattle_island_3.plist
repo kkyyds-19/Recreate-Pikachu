@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>gmi/pic_resbattle_island_3.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,2},{582,692}}</string>
+			<key>offset</key>
+			<string>{-4,5}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{25,129},{582,692}}</string>
+			<key>sourceSize</key>
+			<string>{640,960}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>pic_resbattle_island_3.pvr.ccz</string>
+		<key>size</key>
+		<string>{586,696}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:9c8f07fc10d25adaadfac3c8d9ba73eb:1/1$</string>
+		<key>textureFileName</key>
+		<string>pic_resbattle_island_3.pvr.ccz</string>
+	</dict>
+</dict>
+</plist>

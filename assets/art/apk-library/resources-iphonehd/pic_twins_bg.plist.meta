@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "9f7e8710-67fe-4849-bff2-af06caaf8b0e",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "cb447": {
+      "importer": "sprite-frame",
+      "uuid": "9f7e8710-67fe-4849-bff2-af06caaf8b0e@cb447",
+      "displayName": "",
+      "id": "cb447",
+      "name": "pic_twins_bg",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 960,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "fd79cf43-2289-4f3c-9525-bde6a3ef29f0@6c48a",
+        "atlasUuid": "9f7e8710-67fe-4849-bff2-af06caaf8b0e",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_twins_bg.png",
+    "format": 2,
+    "uuid": "9f7e8710-67fe-4849-bff2-af06caaf8b0e",
+    "textureUuid": "fd79cf43-2289-4f3c-9525-bde6a3ef29f0@6c48a"
+  }
+}

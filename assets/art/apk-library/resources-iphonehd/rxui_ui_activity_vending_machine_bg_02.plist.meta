@@ -1,0 +1,109 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "b111aa31-3517-44c4-9de7-e0130be09c0f",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "0ceed": {
+      "importer": "sprite-frame",
+      "uuid": "b111aa31-3517-44c4-9de7-e0130be09c0f@0ceed",
+      "displayName": "",
+      "id": "0ceed",
+      "name": "rxui_pic_vending_machine_03",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 719,
+        "width": 593,
+        "height": 209,
+        "rawWidth": 593,
+        "rawHeight": 209,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "831b6c13-53e2-4e70-a15a-600d791cffcf@6c48a",
+        "atlasUuid": "b111aa31-3517-44c4-9de7-e0130be09c0f",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b0a29": {
+      "importer": "sprite-frame",
+      "uuid": "b111aa31-3517-44c4-9de7-e0130be09c0f@b0a29",
+      "displayName": "",
+      "id": "b0a29",
+      "name": "rxui_pic_vending_machine_bg_02",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 4,
+        "offsetY": -6,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 593,
+        "height": 715,
+        "rawWidth": 601,
+        "rawHeight": 727,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "831b6c13-53e2-4e70-a15a-600d791cffcf@6c48a",
+        "atlasUuid": "b111aa31-3517-44c4-9de7-e0130be09c0f",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "rxui_ui_activity_vending_machine_bg_02.png",
+    "format": 2,
+    "uuid": "b111aa31-3517-44c4-9de7-e0130be09c0f",
+    "textureUuid": "831b6c13-53e2-4e70-a15a-600d791cffcf@6c48a"
+  }
+}

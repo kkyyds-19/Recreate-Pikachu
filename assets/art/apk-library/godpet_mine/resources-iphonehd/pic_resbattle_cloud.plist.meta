@@ -1,0 +1,247 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "f62a9": {
+      "importer": "sprite-frame",
+      "uuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4@f62a9",
+      "displayName": "",
+      "id": "f62a9",
+      "name": "gmi/pic_resbattle_cloud_1",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": -2,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 322,
+        "rawWidth": 640,
+        "rawHeight": 326,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "afe133d9-c2c5-4b61-943e-a19c9696578a@6c48a",
+        "atlasUuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8169": {
+      "importer": "sprite-frame",
+      "uuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4@b8169",
+      "displayName": "",
+      "id": "b8169",
+      "name": "gmi/pic_resbattle_cloud_2",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": -9,
+        "trimX": 2,
+        "trimY": 326,
+        "width": 640,
+        "height": 249,
+        "rawWidth": 640,
+        "rawHeight": 267,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "afe133d9-c2c5-4b61-943e-a19c9696578a@6c48a",
+        "atlasUuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a24bc": {
+      "importer": "sprite-frame",
+      "uuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4@a24bc",
+      "displayName": "",
+      "id": "a24bc",
+      "name": "gmi/pic_resbattle_entrance",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 1,
+        "trimX": 2,
+        "trimY": 763,
+        "width": 600,
+        "height": 164,
+        "rawWidth": 600,
+        "rawHeight": 190,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "afe133d9-c2c5-4b61-943e-a19c9696578a@6c48a",
+        "atlasUuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40b36": {
+      "importer": "sprite-frame",
+      "uuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4@40b36",
+      "displayName": "",
+      "id": "40b36",
+      "name": "gmi/pic_resbattle_entrance_close",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 577,
+        "width": 600,
+        "height": 184,
+        "rawWidth": 600,
+        "rawHeight": 190,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "afe133d9-c2c5-4b61-943e-a19c9696578a@6c48a",
+        "atlasUuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7a7a9": {
+      "importer": "sprite-frame",
+      "uuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4@7a7a9",
+      "displayName": "",
+      "id": "7a7a9",
+      "name": "gmi/pic_resbattle_entrance_mine",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 604,
+        "trimY": 577,
+        "width": 198,
+        "height": 184,
+        "rawWidth": 198,
+        "rawHeight": 184,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "afe133d9-c2c5-4b61-943e-a19c9696578a@6c48a",
+        "atlasUuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_resbattle_cloud.png",
+    "format": 2,
+    "uuid": "0f98f697-c03b-4cce-9949-c63d3cfbe4f4",
+    "textureUuid": "afe133d9-c2c5-4b61-943e-a19c9696578a@6c48a"
+  }
+}

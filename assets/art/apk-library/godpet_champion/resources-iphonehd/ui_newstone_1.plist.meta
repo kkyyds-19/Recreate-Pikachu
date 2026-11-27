@@ -1,0 +1,155 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "584f8492-b421-4205-879a-541ce2608f03",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "854b0": {
+      "importer": "sprite-frame",
+      "uuid": "584f8492-b421-4205-879a-541ce2608f03@854b0",
+      "displayName": "",
+      "id": "854b0",
+      "name": "gpc/ui_newstone_di001",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 147,
+        "height": 145,
+        "rawWidth": 147,
+        "rawHeight": 145,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "312fa81a-ec76-4a63-a276-691c652f63aa@6c48a",
+        "atlasUuid": "584f8492-b421-4205-879a-541ce2608f03",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7df08": {
+      "importer": "sprite-frame",
+      "uuid": "584f8492-b421-4205-879a-541ce2608f03@7df08",
+      "displayName": "",
+      "id": "7df08",
+      "name": "gpc/ui_newstone_di005",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 104,
+        "trimY": 149,
+        "width": 59,
+        "height": 59,
+        "rawWidth": 59,
+        "rawHeight": 59,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "312fa81a-ec76-4a63-a276-691c652f63aa@6c48a",
+        "atlasUuid": "584f8492-b421-4205-879a-541ce2608f03",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfd15": {
+      "importer": "sprite-frame",
+      "uuid": "584f8492-b421-4205-879a-541ce2608f03@bfd15",
+      "displayName": "",
+      "id": "bfd15",
+      "name": "gpc/ui_newstone_kuang",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 149,
+        "width": 100,
+        "height": 100,
+        "rawWidth": 100,
+        "rawHeight": 100,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "312fa81a-ec76-4a63-a276-691c652f63aa@6c48a",
+        "atlasUuid": "584f8492-b421-4205-879a-541ce2608f03",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "ui_newstone_1.png",
+    "format": 2,
+    "uuid": "584f8492-b421-4205-879a-541ce2608f03",
+    "textureUuid": "312fa81a-ec76-4a63-a276-691c652f63aa@6c48a"
+  }
+}

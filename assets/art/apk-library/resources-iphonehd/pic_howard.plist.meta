@@ -1,0 +1,155 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "ca64ca34-2a60-43e3-b473-065a6abaeb41",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "539e7": {
+      "importer": "sprite-frame",
+      "uuid": "ca64ca34-2a60-43e3-b473-065a6abaeb41@539e7",
+      "displayName": "",
+      "id": "539e7",
+      "name": "pic_howard_00",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 173,
+        "trimY": 2,
+        "width": 169,
+        "height": 214,
+        "rawWidth": 169,
+        "rawHeight": 214,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "02927c40-49a9-44df-9e51-9ff8aaec5be3@6c48a",
+        "atlasUuid": "ca64ca34-2a60-43e3-b473-065a6abaeb41",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d5d7": {
+      "importer": "sprite-frame",
+      "uuid": "ca64ca34-2a60-43e3-b473-065a6abaeb41@9d5d7",
+      "displayName": "",
+      "id": "9d5d7",
+      "name": "pic_howard_01",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 169,
+        "height": 214,
+        "rawWidth": 169,
+        "rawHeight": 214,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "02927c40-49a9-44df-9e51-9ff8aaec5be3@6c48a",
+        "atlasUuid": "ca64ca34-2a60-43e3-b473-065a6abaeb41",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "47caf": {
+      "importer": "sprite-frame",
+      "uuid": "ca64ca34-2a60-43e3-b473-065a6abaeb41@47caf",
+      "displayName": "",
+      "id": "47caf",
+      "name": "pic_howard_get",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 344,
+        "trimY": 2,
+        "width": 56,
+        "height": 47,
+        "rawWidth": 56,
+        "rawHeight": 47,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "02927c40-49a9-44df-9e51-9ff8aaec5be3@6c48a",
+        "atlasUuid": "ca64ca34-2a60-43e3-b473-065a6abaeb41",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_howard.png",
+    "format": 2,
+    "uuid": "ca64ca34-2a60-43e3-b473-065a6abaeb41",
+    "textureUuid": "02927c40-49a9-44df-9e51-9ff8aaec5be3@6c48a"
+  }
+}

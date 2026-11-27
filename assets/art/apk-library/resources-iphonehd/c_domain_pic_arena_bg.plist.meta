@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "4611829c-1e93-4a80-bf88-3ae9595daf22",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "40db4": {
+      "importer": "sprite-frame",
+      "uuid": "4611829c-1e93-4a80-bf88-3ae9595daf22@40db4",
+      "displayName": "",
+      "id": "40db4",
+      "name": "c_domain_pic_arena_bg",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 960,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "3a4f46a5-3a86-487c-9dc8-ff763940422e@6c48a",
+        "atlasUuid": "4611829c-1e93-4a80-bf88-3ae9595daf22",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "c_domain_pic_arena_bg.png",
+    "format": 2,
+    "uuid": "4611829c-1e93-4a80-bf88-3ae9595daf22",
+    "textureUuid": "3a4f46a5-3a86-487c-9dc8-ff763940422e@6c48a"
+  }
+}

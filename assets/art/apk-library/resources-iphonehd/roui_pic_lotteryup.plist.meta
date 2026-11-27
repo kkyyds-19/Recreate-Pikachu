@@ -1,0 +1,293 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "febe0": {
+      "importer": "sprite-frame",
+      "uuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf@febe0",
+      "displayName": "",
+      "id": "febe0",
+      "name": "roui_lotteryup_bg",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 164,
+        "height": 172,
+        "rawWidth": 164,
+        "rawHeight": 172,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f6f665bb-ff7c-4aa3-878d-65b9f2973f00@6c48a",
+        "atlasUuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aa9e7": {
+      "importer": "sprite-frame",
+      "uuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf@aa9e7",
+      "displayName": "",
+      "id": "aa9e7",
+      "name": "roui_lotteryup_coin",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 264,
+        "trimY": 108,
+        "width": 46,
+        "height": 46,
+        "rawWidth": 46,
+        "rawHeight": 46,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f6f665bb-ff7c-4aa3-878d-65b9f2973f00@6c48a",
+        "atlasUuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "be34e": {
+      "importer": "sprite-frame",
+      "uuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf@be34e",
+      "displayName": "",
+      "id": "be34e",
+      "name": "roui_lotteryup_di",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 176,
+        "trimY": 2,
+        "width": 640,
+        "height": 46,
+        "rawWidth": 640,
+        "rawHeight": 46,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f6f665bb-ff7c-4aa3-878d-65b9f2973f00@6c48a",
+        "atlasUuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4380b": {
+      "importer": "sprite-frame",
+      "uuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf@4380b",
+      "displayName": "",
+      "id": "4380b",
+      "name": "roui_lotteryup_light",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 21,
+        "offsetY": 64,
+        "trimX": 312,
+        "trimY": 108,
+        "width": 44,
+        "height": 128,
+        "rawWidth": 256,
+        "rawHeight": 256,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f6f665bb-ff7c-4aa3-878d-65b9f2973f00@6c48a",
+        "atlasUuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5c90a": {
+      "importer": "sprite-frame",
+      "uuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf@5c90a",
+      "displayName": "",
+      "id": "5c90a",
+      "name": "roui_lotteryup_up",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 264,
+        "trimY": 50,
+        "width": 222,
+        "height": 56,
+        "rawWidth": 222,
+        "rawHeight": 56,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f6f665bb-ff7c-4aa3-878d-65b9f2973f00@6c48a",
+        "atlasUuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b05c1": {
+      "importer": "sprite-frame",
+      "uuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf@b05c1",
+      "displayName": "",
+      "id": "b05c1",
+      "name": "roui_lotteryup_wind",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 176,
+        "trimY": 50,
+        "width": 86,
+        "height": 100,
+        "rawWidth": 86,
+        "rawHeight": 100,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f6f665bb-ff7c-4aa3-878d-65b9f2973f00@6c48a",
+        "atlasUuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "roui_pic_lotteryup.png",
+    "format": 2,
+    "uuid": "302f004a-7ec0-4aec-8e4e-06ba335167cf",
+    "textureUuid": "f6f665bb-ff7c-4aa3-878d-65b9f2973f00@6c48a"
+  }
+}

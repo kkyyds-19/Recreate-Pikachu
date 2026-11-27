@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "ed2f901c-e69c-41ad-a6ef-96dbfc05c3d1",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "a41ce": {
+      "importer": "sprite-frame",
+      "uuid": "ed2f901c-e69c-41ad-a6ef-96dbfc05c3d1@a41ce",
+      "displayName": "",
+      "id": "a41ce",
+      "name": "furnace_orig_ui_stone_bg_jinglian",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 547,
+        "height": 602,
+        "rawWidth": 547,
+        "rawHeight": 602,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "610ebfb4-93c5-4c0f-9a4d-36b6a9f90f76@6c48a",
+        "atlasUuid": "ed2f901c-e69c-41ad-a6ef-96dbfc05c3d1",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "furnace_orig_ui_equipment_bg_08.png",
+    "format": 2,
+    "uuid": "ed2f901c-e69c-41ad-a6ef-96dbfc05c3d1",
+    "textureUuid": "610ebfb4-93c5-4c0f-9a4d-36b6a9f90f76@6c48a"
+  }
+}

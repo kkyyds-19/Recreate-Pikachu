@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "f48d23f0-2b9d-466a-a899-5bdf6bf1dc05",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "f3aed": {
+      "importer": "sprite-frame",
+      "uuid": "f48d23f0-2b9d-466a-a899-5bdf6bf1dc05@f3aed",
+      "displayName": "",
+      "id": "f3aed",
+      "name": "pic_huatuo_0",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 960,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "9285f97a-478f-4b30-b3fd-fa6f8b6c1db2@6c48a",
+        "atlasUuid": "f48d23f0-2b9d-466a-a899-5bdf6bf1dc05",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_13.png",
+    "format": 2,
+    "uuid": "f48d23f0-2b9d-466a-a899-5bdf6bf1dc05",
+    "textureUuid": "9285f97a-478f-4b30-b3fd-fa6f8b6c1db2@6c48a"
+  }
+}

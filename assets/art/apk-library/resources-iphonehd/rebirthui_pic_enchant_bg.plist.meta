@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "e0c66eec-aea0-4d6c-8850-8c9e7c8719bc",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "e202c": {
+      "importer": "sprite-frame",
+      "uuid": "e0c66eec-aea0-4d6c-8850-8c9e7c8719bc@e202c",
+      "displayName": "",
+      "id": "e202c",
+      "name": "rebirthui_pic_enchant_bg",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 960,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "b1388c20-1f7f-4b16-a501-d7d2f1dc35cf@6c48a",
+        "atlasUuid": "e0c66eec-aea0-4d6c-8850-8c9e7c8719bc",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "rebirthui_pic_enchant_bg.png",
+    "format": 2,
+    "uuid": "e0c66eec-aea0-4d6c-8850-8c9e7c8719bc",
+    "textureUuid": "b1388c20-1f7f-4b16-a501-d7d2f1dc35cf@6c48a"
+  }
+}

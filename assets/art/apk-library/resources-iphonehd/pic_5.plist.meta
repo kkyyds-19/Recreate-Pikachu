@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "1588c1f8-c82a-4426-b681-e15a0ecb9c02",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "54f18": {
+      "importer": "sprite-frame",
+      "uuid": "1588c1f8-c82a-4426-b681-e15a0ecb9c02@54f18",
+      "displayName": "",
+      "id": "54f18",
+      "name": "pic_huarong_0",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 960,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "b93bf741-cc4d-4d2b-9e72-4b7029025c9e@6c48a",
+        "atlasUuid": "1588c1f8-c82a-4426-b681-e15a0ecb9c02",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_5.png",
+    "format": 2,
+    "uuid": "1588c1f8-c82a-4426-b681-e15a0ecb9c02",
+    "textureUuid": "b93bf741-cc4d-4d2b-9e72-4b7029025c9e@6c48a"
+  }
+}

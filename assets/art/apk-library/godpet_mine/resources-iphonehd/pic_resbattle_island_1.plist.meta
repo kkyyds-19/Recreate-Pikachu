@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "84ac6485-468c-432e-8275-94f971296bfb",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "bf0e8": {
+      "importer": "sprite-frame",
+      "uuid": "84ac6485-468c-432e-8275-94f971296bfb@bf0e8",
+      "displayName": "",
+      "id": "bf0e8",
+      "name": "gmi/pic_resbattle_island_1",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -4,
+        "offsetY": 32,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 632,
+        "height": 788,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "4a157324-8caf-4d21-ba6b-c85f4f912254@6c48a",
+        "atlasUuid": "84ac6485-468c-432e-8275-94f971296bfb",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_resbattle_island_1.png",
+    "format": 2,
+    "uuid": "84ac6485-468c-432e-8275-94f971296bfb",
+    "textureUuid": "4a157324-8caf-4d21-ba6b-c85f4f912254@6c48a"
+  }
+}

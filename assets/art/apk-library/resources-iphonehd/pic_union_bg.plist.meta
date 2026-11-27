@@ -1,0 +1,63 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "a066b6fb-5514-4125-923e-4da171281771",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "af380": {
+      "importer": "sprite-frame",
+      "uuid": "a066b6fb-5514-4125-923e-4da171281771@af380",
+      "displayName": "",
+      "id": "af380",
+      "name": "pic_union_bg",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 640,
+        "height": 960,
+        "rawWidth": 640,
+        "rawHeight": 960,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "d5fb324f-1687-4452-bb52-eeb9d80108cd@6c48a",
+        "atlasUuid": "a066b6fb-5514-4125-923e-4da171281771",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "pic_union_bg.png",
+    "format": 2,
+    "uuid": "a066b6fb-5514-4125-923e-4da171281771",
+    "textureUuid": "d5fb324f-1687-4452-bb52-eeb9d80108cd@6c48a"
+  }
+}

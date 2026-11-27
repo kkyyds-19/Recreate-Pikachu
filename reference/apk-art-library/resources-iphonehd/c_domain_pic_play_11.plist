@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>c_domain_pic_play_8rankspvp_lock_new.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,2},{600,176}}</string>
+			<key>offset</key>
+			<string>{0,-4}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,11},{600,176}}</string>
+			<key>sourceSize</key>
+			<string>{600,190}</string>
+		</dict>
+		<key>c_domain_pic_play_8rankspvp_new.png</key>
+		<dict>
+			<key>frame</key>
+			<string>{{2,180},{600,164}}</string>
+			<key>offset</key>
+			<string>{0,1}</string>
+			<key>rotated</key>
+			<false/>
+			<key>sourceColorRect</key>
+			<string>{{0,12},{600,164}}</string>
+			<key>sourceSize</key>
+			<string>{600,190}</string>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>2</integer>
+		<key>realTextureFileName</key>
+		<string>c_domain_pic_play_11.pvr.ccz</string>
+		<key>size</key>
+		<string>{604,346}</string>
+		<key>smartupdate</key>
+		<string>$TexturePacker:SmartUpdate:a67026eb72c14d255cac65a9e565a269:1/1$</string>
+		<key>textureFileName</key>
+		<string>c_domain_pic_play_11.pvr.ccz</string>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "bb35fc8e-853f-4ed3-bd25-f0d41664a451",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "bb35fc8e-853f-4ed3-bd25-f0d41664a451@6c48a",
+      "displayName": "pic_resbattle_mines",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "bb35fc8e-853f-4ed3-bd25-f0d41664a451",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "bb35fc8e-853f-4ed3-bd25-f0d41664a451@f9941",
+      "displayName": "pic_resbattle_mines",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -0.5,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 861,
+        "height": 1015,
+        "rawWidth": 866,
+        "rawHeight": 1019,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -430.5,
+            -507.5,
+            0,
+            430.5,
+            -507.5,
+            0,
+            -430.5,
+            507.5,
+            0,
+            430.5,
+            507.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            2,
+            1017,
+            863,
+            1017,
+            2,
+            2,
+            863,
+            2
+          ],
+          "nuv": [
+            0.0023094688221709007,
+            0.001962708537782139,
+            0.9965357967667436,
+            0.001962708537782139,
+            0.0023094688221709007,
+            0.9980372914622179,
+            0.9965357967667436,
+            0.9980372914622179
+          ],
+          "minPos": [
+            -430.5,
+            -507.5,
+            0
+          ],
+          "maxPos": [
+            430.5,
+            507.5,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "bb35fc8e-853f-4ed3-bd25-f0d41664a451@6c48a",
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false,
+    "redirect": "bb35fc8e-853f-4ed3-bd25-f0d41664a451@6c48a"
+  }
+}
